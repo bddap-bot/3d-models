@@ -1,0 +1,7 @@
+{
+  "source": "beard-clip.scad",
+  "parts": {
+    "clip": [40, 0, 210],
+    "clip_wide": [40, 0, 210]
+  }
+}

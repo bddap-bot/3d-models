@@ -18,5 +18,6 @@ OpenSCAD sources and renders. Each directory is one model with its own README, s
 | [spice rack](spice-rack) | Parametric four-row tiered spice rack, 381 × 276.9 mm with the back row 152.4 mm up: closed-tube back step with thin-wall Γ tiers hooked onto it, 10 supportless pieces on two A1 mini plates. | [![spice rack](spice-rack/out/assembly.png)](spice-rack) |
 | [headset wall mount](headset-wall-mount) | One-piece supportless wall mount for a VR headset and two controllers: a continuous curved strap holder with an end lip, two capped controller pegs, two countersunk screws reachable straight on. | [![headset wall mount](headset-wall-mount/out/mount.png)](headset-wall-mount) |
 | [gothic windows](gothic-window) | Eight parametric Gothic window frames, 120 × 52.8 mm, each printed as one piece: a 0.4 mm pane for a translucent filament under tracery in a second filament, plain or with leading that divides the glass into paint cells; four to an A1 mini plate. | [![gothic windows](gothic-window/backlit.png)](gothic-window) |
+| [beard clip](beard-clip) | Wavy-slot bobby-pin clip that holds in a full beard by the hair alone and carries a replaceable chewable refill (3–5 mm cocktail straw, or 6–8.5 mm straw or stick in the wide part) in a hanging tapered tube. | [![beard clip](beard-clip/scale.png)](beard-clip) |
 
 MIT, see [LICENSE](LICENSE).
