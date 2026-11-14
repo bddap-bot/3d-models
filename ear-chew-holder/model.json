@@ -1,0 +1,6 @@
+{
+  "source": "ear-chew-holder.scad",
+  "parts": {
+    "holder": [0, 0, 0]
+  }
+}
