@@ -1,6 +1,6 @@
 # 3d-models
 
-OpenSCAD sources and renders. Each directory is one model with its own README, source, and `out/` with the STL and preview of every part. `./build` regenerates `out/` from source and CI rejects a stale one; the contract is in [AGENTS.md](AGENTS.md).
+3D model sources and renders. `./build` regenerates each OpenSCAD model's `out/` from source and CI rejects a stale one; the contract is in [AGENTS.md](AGENTS.md).
 
 | model | description | thumbnail |
 |---|---|---|
@@ -8,7 +8,7 @@ OpenSCAD sources and renders. Each directory is one model with its own README, s
 | [hopper](hopper) | Parametric seed hopper for a green-cheek conure feeder: wedge body filling a 140 × 170 mm cage door, ~1 L, refilled from outside, hull-lipped tray with perch. One spec, several models' answers. | [![hopper](hopper/codex/out/assembly.png)](hopper) |
 | [hopper critic loop](hopper/critic-loop) | Six clean-room hopper runs comparing one-shot delivery with capped independent-critic loops. | [![critic loop](hopper/critic-loop/B2/out/assembly.png)](hopper/critic-loop) |
 | [hopper v3](hopper/v3) | Two one-piece small-door conure hoppers: a rail-saddle plane-flow wedge and a snap-flange inclined magazine. | [![hopper v3](hopper/v3/candidate-a/out/candidate_a.png)](hopper/v3) |
-| [med-tracker](med-tracker) | Two-medicine infant dose dial with 24-position peg rings, bottle wells, syringe holders, and large AM/PM numerals. | [![med-tracker](med-tracker/out/assembly.png)](med-tracker) |
+| [med-tracker](med-tracker) | Two-medicine infant dose dial with one ring of 24 syringe sockets, bottle wells, and large AM/PM numerals. | [![med-tracker](med-tracker/out/assembly.png)](med-tracker) |
 | [cable-spool](cable-spool) | One-piece supportless cable spool with a conical top flange and 2–10 mm keyhole slots in both flanges for the cable ends, in 130, 82 and 41 mm sizes. | [![cable-spool](cable-spool/out/spool.png)](cable-spool) |
 | [skyrim-horn](skyrim-horn) | Original Nordic-fantasy curved horn LED tea-light holder with a raised-hexagon two-screw wall mount and long centered arm. | [![skyrim-horn](skyrim-horn/out/assembly.png)](skyrim-horn) |
 | [plumeria](plumeria) | Single-piece 165 mm relief of three plumeria flowers over six veined leaves, flat-backed and supportless, with its editable Blender source and a two-colour plate. | [![plumeria](plumeria/plumeria.png)](plumeria) |

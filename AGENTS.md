@@ -6,7 +6,7 @@ The history of a codebase should not be encoded in or inferrable from the codeba
 
 Delete code comments; keep only a why the code cannot show.
 
-Each `model.json` names a `.scad` in its directory and lists exported parts with
+Each `model.json` names a `.scad` under its directory and lists exported parts with
 preview rotations. Use an existing manifest as the format reference.
 
 Run `./build`, commit the generated STL and PNG for each part under `out/`, and add

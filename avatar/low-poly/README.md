@@ -10,7 +10,7 @@ Lumen Relay is an original, faceted holographic humanoid for a phone-first voice
 |---|---|---:|
 | [`lumen-relay.vrm`](lumen-relay.vrm) | VRM 1.0, humanoid metadata, expressions, nine clips | 318,344 bytes |
 | [`lumen-relay.glb`](lumen-relay.glb) | generic glTF runtime fallback with the same clips | 301,644 bytes |
-| [`lumen-relay.blend`](lumen-relay.blend) | editable Blender source with rig, actions, materials, camera and lights | 270,507 bytes |
+| [`lumen-relay.blend`](lumen-relay.blend) | editable Blender source with rig, actions, materials, camera and lights | |
 
 - Exported triangles: **520** in both runtime files; budget: 5,000.
 - Meshes: 19; armature bones: 54; required VRM humanoid bones plus shoulders, eyes, fingers and toes are mapped.
