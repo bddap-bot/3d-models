@@ -2,7 +2,7 @@
 
 A parametric OpenSCAD seed hopper for a green-cheek conure feeder: wedge (plane-flow) body that fills a 140 × 170 mm cage door opening, about 1 litre, refilled from outside, hull-lipped tray with a perch below, printable on a Bambu Lab A1 mini in PETG without clogging on dried banana slices. Full brief: [spec.md](spec.md).
 
-The same spec was handed to several models with no workflow or tools prescribed. Each lane directory is one model's complete, unedited answer: its `hopper.scad`, its `REPORT.md` (approach, dead ends, dimensions, and the verification it actually ran), its verification and render scripts, and its renders. Its `out/` holds the STL and preview of every part, written by the root `./build` (see [AGENTS.md](../AGENTS.md)).
+The same spec was handed to several models with no workflow or tools prescribed. Each lane directory is one model's complete answer: its `hopper.scad`, its `REPORT.md` (approach, dead ends, dimensions, and the verification it actually ran), its verification and render scripts, and its renders. Its `out/` holds the STL and preview of every part, written by the root `./build` (see [AGENTS.md](../AGENTS.md)).
 
 | codex | fable | opus | kimi |
 |---|---|---|---|

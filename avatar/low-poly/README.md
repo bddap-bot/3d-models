@@ -61,7 +61,7 @@ The exported names are stable public identifiers. One-shot states hold their fin
 
 ## Rebuild and verification
 
-Run `./avatar/low-poly/build.sh` from the repository root. The build uses CPU-only Blender 5.0.1 in background mode, exports VRM and GLB, renders proofs, copies the moving animation accessors from the GLB into the VRM container, then loads both files through three.js and three-vrm. Software GL is used when the optional `gl` module exists; otherwise the verifier asserts the scene graph, mixer playback, animation continuity, expressions and structure.
+Run `./avatar/low-poly/build.sh` from the repository root. The build uses Blender 5.0.1 in background mode, exports VRM and GLB, renders proofs, copies the moving animation accessors from the GLB into the VRM container, then loads both files through three.js and three-vrm. Software GL is used when the optional `gl` module exists; otherwise the verifier asserts the scene graph, mixer playback, animation continuity, expressions and structure.
 
 The VRM Add-on export step emits static action accessors while it temporarily establishes the required humanoid T-pose. [`repair-vrm-animations.mjs`](repair-vrm-animations.mjs) replaces only those accessors with the matching, validated Blender glTF action data; all VRM 1.0 metadata remains from the add-on export.
 
@@ -71,7 +71,7 @@ The VRM Add-on export step emits static action accessors while it temporarily es
 |---|---|---|
 | [`generate.py`](generate.py) | original avatar geometry, weights, facial shapes, material and animation authored procedurally in this repository | MIT, repository [`LICENSE`](../../LICENSE) |
 | [VRM Add-on for Blender v4.7.1](https://github.com/saturday06/VRM-Addon-for-Blender/releases/tag/v4.7.1), release SHA-256 `1fba87c3c6b2f995120f76c023bb11ab108b0a4a276872b4c10b20fae73e65ca` | standard humanoid armature, VRM 1.0 metadata and MToon export | MIT OR GPL-3.0-or-later |
-| [Blender 5.0.1](https://www.blender.org/) | CPU-only modeling, animation, export and proof rendering tool | GPL-3.0-or-later |
+| [Blender 5.0.1](https://www.blender.org/) | modeling, animation, export and proof rendering tool | GPL-3.0-or-later |
 | [Khronos glTF Blender I/O 5.0.21](https://github.com/KhronosGroup/glTF-Blender-IO) | GLB writer embedded in Blender and used by the VRM add-on | Apache-2.0 |
 | [three.js 0.180.0](https://github.com/mrdoob/three.js/tree/r180) | headless glTF loading, mixer playback and structure validation | MIT |
 | [@pixiv/three-vrm 3.4.2](https://github.com/pixiv/three-vrm/releases/tag/v3.4.2) | VRM 1.0 loading, humanoid and expression validation | MIT |

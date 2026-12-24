@@ -74,7 +74,7 @@ Run from the repository root:
 ./avatar/reasonable-poly/build.sh
 ```
 
-The build enters the pinned Nix tool environment, regenerates the texture, source, exports and proofs with Blender 5.0.1 on CPU, and reloads the VRM through three's `GLTFLoader` with three-vrm's `VRMLoaderPlugin`. It then loads every GLB clip through `AnimationMixer`, checks the triangle budget and morph displacement, and attempts a software GL context before falling back to structural render assertions when one is unavailable.
+The build enters the pinned Nix tool environment, regenerates the texture, source, exports and proofs with Blender 5.0.1, and reloads the VRM through three's `GLTFLoader` with three-vrm's `VRMLoaderPlugin`. It then loads every GLB clip through `AnimationMixer`, checks the triangle budget and morph displacement, and attempts a software GL context before falling back to structural render assertions when one is unavailable.
 
 ## Originality and licenses
 
@@ -82,7 +82,7 @@ No downloaded mesh, texture, character design or likeness is present. Geometry, 
 
 | component | role | source and license |
 |---|---|---|
-| Blender 5.0.1 | authoring and CPU proof rendering only | [blender.org](https://www.blender.org/), GPL-3.0-or-later; no Blender code is embedded in the asset |
+| Blender 5.0.1 | authoring and proof rendering only | [blender.org](https://www.blender.org/), GPL-3.0-or-later; no Blender code is embedded in the asset |
 | Khronos glTF Blender I/O 5.0.21 | GLB export, bundled with Blender 5.0.1 | [Blender repository](https://projects.blender.org/blender/blender-addons/src/branch/main/io_scene_gltf2), Apache-2.0 |
 | VRM Add-on for Blender 4.7.1 | VRM 1.0 export only, archive SHA-256 `1fba87c3c6b2f995120f76c023bb11ab108b0a4a276872b4c10b20fae73e65ca` | [release](https://github.com/saturday06/VRM-Addon-for-Blender/releases/tag/v4.7.1), MIT |
 | three 0.186.0 | loader verification only | [three.js](https://github.com/mrdoob/three.js), MIT |
